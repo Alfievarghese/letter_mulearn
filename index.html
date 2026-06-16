@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en-US" data-theme="light">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Dr. Eleanor Gaye">
+    <meta name="description" content="Official admission correspondence and research proposals from the University of Awesome, Science Faculty to Miss Eileen Dover.">
+    <title>Awesome Science Application Correspondence | University of Awesome</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Outfit:wght@300..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <!-- Premium Header Portal Nav -->
+    <header class="portal-header">
+      <div class="logo-area">
+        <svg class="portal-logo" viewBox="0 0 100 100" width="40" height="40">
+          <circle cx="50" cy="50" r="46" fill="none" stroke="currentColor" stroke-width="4"/>
+          <path d="M50,15 L75,40 L60,40 L60,80 L40,80 L40,40 L25,40 Z" fill="currentColor"/>
+          <circle cx="50" cy="27" r="4" fill="var(--bg-card)"/>
+        </svg>
+        <div class="logo-text">
+          <span class="portal-title">UoA Portal</span>
+          <span class="portal-subtitle">Secure Correspondence Client</span>
+        </div>
+      </div>
+      <div class="portal-actions">
+        <div class="status-indicator">
+          <span class="pulse-dot"></span>
+          <span class="status-text">Official Channel</span>
+        </div>
+        <button id="theme-toggle" class="icon-button" aria-label="Toggle Theme">
+          <svg class="theme-icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="theme-icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <main class="portal-container">
+      <!-- Sidebar / Meta Control Panel -->
+      <section class="sidebar-panel">
+        <div class="card meta-card">
+          <div class="seal-container">
+            <svg class="university-seal" viewBox="0 0 200 200" width="100" height="100">
+              <defs>
+                <path id="textPath" d="M 100, 100 m -60, 0 a 60,60 0 1,1 120,0 a 60,60 0 1,1 -120,0" />
+              </defs>
+              <circle cx="100" cy="100" r="80" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 4"/>
+              <circle cx="100" cy="100" r="70" fill="none" stroke="currentColor" stroke-width="1"/>
+              <path d="M70,90 L100,60 L130,90 L115,90 L115,130 L85,130 L85,90 Z" fill="currentColor"/>
+              <text font-size="10" font-family="'Outfit', sans-serif" letter-spacing="2" fill="currentColor">
+                <textPath href="#textPath" startOffset="50%" text-anchor="middle">UNIVERSITY OF AWESOME • SCIENTIA •</textPath>
+              </text>
+            </svg>
+          </div>
+          
+          <div class="doc-badge">Document Ref: #UOA-SCI-2016-042</div>
+          
+          <div class="meta-section">
+            <h4>Correspondence Details</h4>
+            <ul class="meta-list">
+              <li>
+                <span class="meta-label">Date Received</span>
+                <span class="meta-value value-date"><time datetime="2016-01-20">20 Jan 2016</time></span>
+              </li>
+              <li>
+                <span class="meta-label">Status</span>
+                <span class="meta-value badge badge-success">Processed</span>
+              </li>
+              <li>
+                <span class="meta-label">Sender</span>
+                <span class="meta-value">Dr. Eleanor Gaye</span>
+              </li>
+              <li>
+                <span class="meta-label">Recipient</span>
+                <span class="meta-value">Miss Eileen Dover</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Interactive Audio Widget -->
+          <div class="audio-widget">
+            <div class="audio-details">
+              <span class="audio-title">Audio Readout Preview</span>
+              <span class="audio-duration" id="audio-time">0:00 / 0:42</span>
+            </div>
+            <div class="audio-controls">
+              <button id="audio-play-btn" class="play-button" aria-label="Play Audio">
+                <svg id="play-icon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                  <polygon points="5,3 19,12 5,21"></polygon>
+                </svg>
+                <svg id="pause-icon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" style="display:none;">
+                  <rect x="6" y="4" width="4" height="16"></rect>
+                  <rect x="14" y="4" width="4" height="16"></rect>
+                </svg>
+              </button>
+              <div class="audio-waveform">
+                <div class="wave-bar"></div>
+                <div class="wave-bar"></div>
+                <div class="wave-bar"></div>
+                <div class="wave-bar"></div>
+                <div class="wave-bar"></div>
+                <div class="wave-bar"></div>
+                <div class="wave-bar"></div>
+                <div class="wave-bar"></div>
+                <div class="wave-bar"></div>
+                <div class="wave-bar"></div>
+                <div class="wave-bar"></div>
+                <div class="wave-bar"></div>
+                <div class="wave-bar"></div>
+                <div class="wave-bar"></div>
+                <div class="wave-bar"></div>
+                <div class="wave-bar"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Actions -->
+          <div class="meta-actions">
+            <button onclick="window.print()" class="btn btn-secondary">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 6 2 18 2 18 9"></polyline>
+                <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+                <rect x="6" y="14" width="12" height="8"></rect>
+              </svg>
+              Print Letter
+            </button>
+            <a href="#reply-section" class="btn btn-primary">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              </svg>
+              Compose Reply
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive Research Insights Card -->
+        <div class="card insights-card">
+          <h3>Interactive Insights</h3>
+          <p class="insight-text">Hover or tap highlighted elements (like abbreviations or chemical formula names) in the letter to reveal interactive academic annotations.</p>
+          <div id="annotation-box" class="annotation-box">
+            <div class="annotation-placeholder">Select an annotated term in the letter text...</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Main Letter Board -->
+      <section class="letter-board">
+        <article class="letter-parchment">
+          <!-- Letter Top: Sender Info -->
+          <header class="letter-header">
+            <address class="sender-column">
+              <strong>Dr. Eleanor Gaye</strong><br>
+              Awesome Science faculty<br>
+              University of Awesome<br>
+              Bobtown, CA 99999,<br>
+              USA<br>
+              <strong>Tel</strong>: 123-456-7890<br>
+              <strong>Email</strong>: no_reply@example.com
+            </address>
+            
+            <p class="sender-column date-row">
+              <time datetime="2016-01-20">20 January 2016</time>
+            </p>
+            
+            <address class="recipient-info">
+              <strong>Miss Eileen Dover</strong><br>
+              4321 Cliff Top Edge<br>
+              Dover, CT9 XXX<br>
+              UK
+            </address>
+          </header>
+
+          <!-- Letter Subject Header -->
+          <h1 class="letter-subject">Re: Eileen Dover university application</h1>
+
+          <!-- Letter Body -->
+          <section class="letter-content">
+            <p>Dear Eileen,</p>
+
+            <p>Thank you for your recent application to join us at the University of Awesome's science faculty to study as part of your <abbr id="abbr-phd" title="Doctor of Philosophy">PhD</abbr> (Doctor of Philosophy) next year. I will answer your questions one by one, in the following sections.</p>
+
+            <h2>Starting dates</h2>
+
+            <p>We are happy to accommodate you starting your study with us at any time, however it would suit us better if you could start at the beginning of a semester; the start dates for each one are as follows:</p>
+
+            <ul class="dates-list">
+              <li>First semester: <time datetime="2016-09-09">9 September 2016</time></li>
+              <li>Second semester: <time datetime="2017-01-15">15 January 2017</time></li>
+              <li>Third semester: <time datetime="2017-05-02">2 May 2017</time></li>
+            </ul>
+
+            <p>Please let me know if this is ok, and if so which start date you would prefer.</p>
+
+            <p>You can find more information about <a href="http://www.example.com" title="table of awesome university important dates" class="portal-link">important university dates</a> on our website.</p>
+
+            <h2>Subjects of study</h2>
+
+            <p>At the Awesome Science Faculty, we have a pretty open-minded research facility — as long as the subjects fall somewhere in the realm of science and technology. You seem like an intelligent, dedicated researcher, and just the kind of person we'd like to have on our team. Saying that, of the ideas you submitted we were most intrigued by are as follows, in order of priority:</p>
+
+            <ol class="subjects-list">
+              <li>
+                Turning <span class="formula" data-formula="H2O" data-def="Water: A chemical compound consisting of two hydrogen atoms bound to a single oxygen atom. Indispensable for all known forms of life.">H<sub>2</sub>O</span> into wine, and the health benefits of Resveratrol (<span class="formula" data-formula="C14H12O3" data-def="Resveratrol: A natural polyphenolic compound found in red grapes, berries, and red wine. Well-known for anti-aging and antioxidant properties.">C<sub>14</sub>H<sub>12</sub>O<sub>3</sub></span>.)
+              </li>
+              <li>
+                Measuring the effect on performance of funk bassplayers at temperatures exceeding 30°C (86°F), when the audience size exponentially increases (effect of 3 × 10<sup>3</sup> increasing to 3 × 10<sup>4</sup>.)
+              </li>
+              <li>
+                <abbr id="abbr-html" title="Hypertext Markup Language">HTML</abbr>, Hypertext Markup Language, and <abbr id="abbr-css" title="Cascading Style Sheets">CSS</abbr>, Cascading Style Sheets, constructs for representing musical scores.
+              </li>
+            </ol>
+
+            <p>So please can you provide more information on each of these subjects, including how long you'd expect the research to take, required staff and other resources, and anything else you think we'd need to know? Thanks.</p>
+
+            <h2>Exotic dance moves</h2>
+
+            <p>Yes, you are right! As part of my post-doctorate work, I <em>did</em> study exotic tribal dances. To answer your question, my favourite dances are as follows, with definitions:</p>
+
+            <dl class="dance-definitions">
+              <dt>Polynesian chicken dance</dt>
+              <dd>A little known but <em>very</em> influential dance dating back as far as 300 <abbr id="abbr-bce" title="Before Common Era">BCE</abbr>, a whole village would dance around in a circle like chickens, to encourage their livestock to be "fruitful".</dd>
+              
+              <dt>Icelandic brownian shuffle</dt>
+              <dd>Before the Icelanders developed fire as a means of getting warm, they used to practice this dance, which involved huddling close together in a circle on the floor, and shuffling their bodies around in imperceptibly tiny, very rapid movements. One of my fellow students used to say that he thought this dance inspired modern styles such as Twerking.</dd>
+              
+              <dt>Arctic robot dance</dt>
+              <dd>An interesting example of historic misinformation, English explorers in the 1960s believed to have discovered a new dance style characterised by "robotic", stilted movements, being practiced by inhabitants of Northern Alaska and Canada. Later on however it was discovered that they were just moving like this because they were really cold.</dd>
+            </dl>
+
+            <p>For more of my research, see my <a href="http://www.example.com" aria-label="Dr Gaye's exotic dance research" class="portal-link">exotic dance research page</a>.</p>
+
+            <p>Yours sincerely,</p>
+
+            <p class="signature-block">
+              Dr Eleanor Gaye
+            </p>
+          </section>
+
+          <!-- Letter Footer/Motto -->
+          <footer class="letter-footer">
+            <p>University of Awesome motto: <q>Be awesome to each other.</q> -- <cite>The memoirs of Bill S Preston, <abbr id="abbr-esq" title="Esquire">Esq.</abbr></cite></p>
+          </footer>
+        </article>
+
+        <!-- Interactive Reply Composer -->
+        <section id="reply-section" class="reply-composer-area">
+          <div class="card composer-card">
+            <div class="composer-header">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path>
+                <path d="M18.5 2.5a2.121 2.121 0 1 1 3 3L12 15l-4 1 1-4z"></path>
+              </svg>
+              <h3>Draft Response</h3>
+            </div>
+            
+            <form id="reply-form" class="composer-form">
+              <div class="form-row split">
+                <div class="input-group">
+                  <label for="reply-from">From (Applicant)</label>
+                  <input type="text" id="reply-from" value="Miss Eileen Dover" readonly>
+                </div>
+                <div class="input-group">
+                  <label for="reply-to">To (Faculty)</label>
+                  <input type="text" id="reply-to" value="Dr. Eleanor Gaye" readonly>
+                </div>
+              </div>
+              
+              <div class="input-group">
+                <label for="reply-subject">Subject</label>
+                <input type="text" id="reply-subject" value="Re: Awesome science application correspondence - Response" required>
+              </div>
+
+              <div class="input-group">
+                <label for="reply-date">Preferred Start Semester</label>
+                <select id="reply-date">
+                  <option value="First semester: 9 September 2016">First semester: 9 September 2016</option>
+                  <option value="Second semester: 15 January 2017">Second semester: 15 January 2017</option>
+                  <option value="Third semester: 2 May 2017">Third semester: 2 May 2017</option>
+                </select>
+              </div>
+
+              <div class="input-group">
+                <label for="reply-body">Letter Body</label>
+                <textarea id="reply-body" rows="6" placeholder="Dear Dr. Gaye,&#10;&#10;Thank you for your response. Regarding the starting dates..." required></textarea>
+                <div class="textarea-footer">
+                  <span id="char-counter">0 / 1000 characters</span>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-large">
+                <span>Submit Response Securely</span>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </button>
+            </form>
+          </div>
+        </section>
+      </main>
+
+      <!-- Toast Notification Container -->
+      <div id="toast-container" class="toast-container"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
